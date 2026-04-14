@@ -1,4 +1,4 @@
-# Hey, I'm ftahas 👋
+# Hey, I'm Felipe 👋
 
 > *Physicist turned data scientist — bridging the gap between fundamental science and intelligent systems.*
 
