@@ -1,6 +1,6 @@
 # Hey, I'm Felipe 👋
 
-> *Physicist turned data scientist — bridging the gap between fundamental science and intelligent systems.*
+> *Physicist and data scientist — bridging the gap between fundamental science and intelligent systems.*
 
 I think about data the way physicists think about the universe: there are patterns everywhere, and the right model can reveal them. 
 I work at the intersection of **physics**, **machine learning**, and **data science**, building tools and models that make sense of complex systems.
